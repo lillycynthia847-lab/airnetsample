@@ -1016,9 +1016,9 @@ h4 { font-size: 1.25rem; }
 }
 
 .package-tab.active {
-  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  background: var(--primary);
   color: var(--white);
-  box-shadow: 0 4px 15px rgba(27, 31, 75, 0.3);
+  box-shadow: 0 4px 15px rgba(27, 31, 75, 0.25);
 }
 .package-tab:hover:not(.active) { background: var(--gray-200); }
 
@@ -1045,7 +1045,7 @@ h4 { font-size: 1.25rem; }
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 4px;
-  background: linear-gradient(135deg, var(--gray-300), var(--gray-400));
+  background: var(--gray-300);
   transition: background var(--transition-base);
 }
 
@@ -1055,7 +1055,7 @@ h4 { font-size: 1.25rem; }
 }
 
 .package-card:hover::before {
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
 }
 
 .package-card.highlighted {
@@ -1064,7 +1064,7 @@ h4 { font-size: 1.25rem; }
 }
 
 .package-card.highlighted::before {
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
   height: 4px;
 }
 
@@ -1075,7 +1075,7 @@ h4 { font-size: 1.25rem; }
   position: absolute;
   top: 16px;
   right: 16px;
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
   color: var(--white);
   padding: 4px 14px;
   border-radius: var(--radius-full);
@@ -2680,30 +2680,29 @@ h4 { font-size: 1.25rem; }
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 4px;
-  background: linear-gradient(135deg, var(--gray-200), var(--gray-300));
+  background: var(--gray-200);
   transition: background var(--transition-base);
 }
 
 .service-card:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-xl);
-  border-color: transparent;
+  border-color: var(--gray-200);
 }
 
 .service-card:hover::before {
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
 }
 
 .service-card--featured {
-  background: linear-gradient(var(--white), var(--white)) padding-box,
-              linear-gradient(135deg, var(--accent), var(--purple)) border-box;
-  border: 2px solid transparent;
-  box-shadow: 0 8px 30px rgba(201, 75, 124, 0.2);
+  background: var(--white);
+  border: 2px solid var(--accent);
+  box-shadow: 0 8px 30px rgba(201, 75, 124, 0.15);
   transform: scale(1.03);
 }
 
 .service-card--featured::before {
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
   height: 5px;
 }
 
@@ -2722,7 +2721,7 @@ h4 { font-size: 1.25rem; }
   position: absolute;
   top: 20px;
   right: 20px;
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
   color: var(--white);
   padding: 4px 14px;
   border-radius: var(--radius-full);
@@ -2736,7 +2735,7 @@ h4 { font-size: 1.25rem; }
   width: 60px;
   height: 60px;
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, rgba(201,75,124,0.1), rgba(123,63,160,0.1));
+  background: rgba(201, 75, 124, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;

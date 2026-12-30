@@ -407,15 +407,21 @@ h4 { font-size: 1.25rem; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: var(--space-lg);
+  gap: 1.25rem;
 }
 
 .nav-links a:not(.btn) {
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--gray-700);
   position: relative;
   padding: 8px 0;
   white-space: nowrap;
+}
+
+.nav-links a:not(.btn):hover,
+.nav-links a:not(.btn).active {
+  color: var(--primary);
 }
 
 .nav-links a:not(.btn)::after {
@@ -425,13 +431,19 @@ h4 { font-size: 1.25rem; }
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(135deg, var(--accent), var(--purple));
+  background: var(--accent);
   transition: width var(--transition-base);
 }
 
 .nav-links a:not(.btn):hover::after,
 .nav-links a:not(.btn).active::after {
   width: 100%;
+}
+
+.nav-cta {
+  padding: 10px 22px;
+  font-size: 0.92rem;
+  margin-left: 0.25rem;
 }
 
 /* ---------- Nav Dropdown (More) ---------- */

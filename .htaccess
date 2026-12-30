@@ -1,4 +1,6 @@
+Options -MultiViews
 RewriteEngine On
+RewriteBase /
 
 # Redirect /index.html and /index to /
 RewriteCond %{THE_REQUEST} \s/+index(\.html)?[\s?] [NC]

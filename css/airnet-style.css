@@ -210,10 +210,7 @@ h4 { font-size: 1.25rem; }
   font-size: 2.25rem;
   font-weight: 800;
   margin-bottom: var(--space-sm);
-  background: linear-gradient(135deg, var(--primary), var(--accent));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--primary);
 }
 
 .section-title p {
@@ -398,9 +395,14 @@ h4 { font-size: 1.25rem; }
 .nav-logo-text {
   font-size: 1.3rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
   color: var(--primary);
 }
-.nav-logo-text span { color: var(--accent); }
+.nav-logo-text span {
+  color: var(--primary);
+  font-weight: 500;
+  opacity: 0.78;
+}
 
 .nav-links {
   display: flex;
@@ -763,17 +765,24 @@ h4 { font-size: 1.25rem; }
 }
 
 .hero-badge {
-  display: inline-block;
-  background: rgba(201, 75, 124, 0.15);
-  border: 1px solid rgba(201, 75, 124, 0.4);
-  color: var(--accent-light);
-  padding: 6px 18px;
-  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.85);
   font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: var(--space-lg);
+}
+
+.hero-badge::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background: var(--accent);
+  flex-shrink: 0;
 }
 
 .hero-text {
@@ -791,10 +800,7 @@ h4 { font-size: 1.25rem; }
 }
 
 .hero-text h1 .highlight {
-  background: linear-gradient(135deg, var(--accent-light), var(--accent));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent-light);
 }
 
 .hero-text p {
@@ -1350,7 +1356,7 @@ h4 { font-size: 1.25rem; }
 }
 
 .about-teaser-text .about-subtitle {
-  color: var(--sky-blue);
+  color: var(--accent);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -1408,7 +1414,7 @@ h4 { font-size: 1.25rem; }
 .stat-card h2 {
   font-size: 3.5rem;
   font-weight: 800;
-  color: var(--sky-blue);
+  color: var(--white);
   line-height: 1;
   margin: 0;
   font-family: var(--font-family);
@@ -1447,14 +1453,14 @@ h4 { font-size: 1.25rem; }
 .value-card:hover {
   transform: translateY(-10px);
   box-shadow: var(--shadow-lg);
-  border-color: var(--sky-blue);
+  border-color: var(--accent);
 }
 
 .value-icon {
   width: 60px;
   height: 60px;
-  background: var(--sky-blue-light);
-  color: var(--sky-blue);
+  background: rgba(201, 75, 124, 0.1);
+  color: var(--accent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1783,10 +1789,15 @@ h4 { font-size: 1.25rem; }
 .footer-brand .footer-logo-text {
   font-size: 1.5rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
   color: var(--white);
   margin-bottom: var(--space-md);
 }
-.footer-brand .footer-logo-text span { color: var(--accent); }
+.footer-brand .footer-logo-text span {
+  color: var(--white);
+  font-weight: 500;
+  opacity: 0.75;
+}
 
 .footer-brand p {
   color: var(--gray-400);
@@ -2402,7 +2413,7 @@ h4 { font-size: 1.25rem; }
 
 .vm-heading em {
   font-style: italic;
-  color: var(--sky-blue);
+  color: var(--accent-light);
 }
 
 .vm-text-light .vm-heading em {
@@ -2584,17 +2595,24 @@ h4 { font-size: 1.25rem; }
 }
 
 .page-hero-badge {
-  display: inline-block;
-  background: rgba(0, 174, 239, 0.15);
-  border: 1px solid rgba(0, 174, 239, 0.4);
-  color: var(--sky-blue);
-  padding: 6px 20px;
-  border-radius: var(--radius-full);
-  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   margin-bottom: var(--space-lg);
+}
+
+.page-hero-badge::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  background: var(--accent);
+  flex-shrink: 0;
 }
 
 .page-hero-content h1 {
@@ -2607,10 +2625,7 @@ h4 { font-size: 1.25rem; }
 
 .page-hero-content h1 em {
   font-style: normal;
-  background: linear-gradient(135deg, var(--accent), var(--purple));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--accent-light);
 }
 
 .page-hero-content p {
@@ -2853,7 +2868,7 @@ h4 { font-size: 1.25rem; }
   display: block;
   font-size: 1.8rem;
   font-weight: 900;
-  color: var(--sky-blue);
+  color: var(--white);
   line-height: 1;
 }
 
